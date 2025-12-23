@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - Sam K-FX Shop</title>
+    <link rel="stylesheet" href="Styles/Styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   
+    <header>
+        <nav class="menu">
+            <ul>
+                <img class="logo" src="images/Logo.jpeg" height="100px" width="70px">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="contact us.html">Contact us</a></li>
+                <li><a href="FAQs.html" class="active">FAQs</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+            </ul>
+            <ul class="buttons">
+                <button class="login-button" title="log in"> Log in</button>
+                <button class="signup-button" title="Sign up">Sign up</button>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="faqs-container">
+        <!-- Hero Section -->
+        <section class="faqs-hero">
+            <div class="hero-content">
+                <h1>Frequently Asked Questions</h1>
+                <p>Find answers to common questions about our vehicles and services</p>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="faqs-search">
+            <div class="container">
+                <div class="search-box">
+                    <input type="text" id="faqSearch" placeholder="Search for questions or topics...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <p class="search-help">Type your question or browse categories below</p>
+            </div>
+        </section>
+
+        <!-- Categories Navigation -->
+        <section class="faqs-categories">
+            <div class="container">
+                <div class="categories-scroll">
+                    <button class="category-btn active" data-category="all">All Questions</button>
+                    <button class="category-btn" data-category="general">General</button>
+                    <button class="category-btn" data-category="purchasing">Purchasing</button>
+                    <button class="category-btn" data-category="financing">Financing</button>
+                    <button class="category-btn" data-category="test-drives">Test Drives</button>
+                    <button class="category-btn" data-category="delivery">Delivery</button>
+                    <button class="category-btn" data-category="warranty">Warranty & Service</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs Content -->
+        <section class="faqs-content">
+            <div class="container">
+                <!-- General Questions -->
+                <div class="faq-category" data-category="general">
+                    <h2 class="category-title">General Questions</h2>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What makes Sam K-FX different from other car dealers?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>At Sam K-FX, we pride ourselves on offering:</p>
+                            <ul>
+                                <li>Premium quality vehicles with thorough inspections</li>
+                                <li>Transparent pricing with no hidden fees</li>
+                                <li>Personalized customer service</li>
+                                <li>Flexible financing options</li>
+                                <li>Comprehensive after-sales support</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Where are you located and what are your operating hours?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Our showroom is located at 123 Luxury Motors Avenue, Westlands, Nairobi. We're open:</p>
+                            <ul>
+                                <li>Monday - Friday: 8:00 AM - 6:00 PM</li>
+                                <li>Saturday: 9:00 AM - 4:00 PM</li>
+                                <li>Sunday: Closed</li>
+                            </ul>
+                            <p>We recommend scheduling an appointment to ensure we can give you our full attention.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Do you offer vehicle maintenance services?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we have a state-of-the-art service center staffed with certified technicians. We offer:</p>
+                            <ul>
+                                <li>Routine maintenance (oil changes, brake service, etc.)</li>
+                                <li>Diagnostic services</li>
+                                <li>Repairs and parts replacement</li>
+                                <li>Genuine parts and accessories</li>
+                                <li>Warranty services</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Purchasing Questions -->
+                <div class="faq-category" data-category="purchasing">
+                    <h2 class="category-title">Purchasing Process</h2>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What is included in the purchase price?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Our purchase prices include:</p>
+                            <ul>
+                                <li>Full vehicle price</li>
+                                <li>Standard warranty</li>
+                                <li>Vehicle registration and documentation</li>
+                                <li>Pre-delivery inspection</li>
+                                <li>Complimentary first service</li>
+                            </ul>
+                            <p>Additional costs may include insurance, optional extended warranty, and any accessories you choose to add.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Can I place a vehicle on hold?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we can place a vehicle on hold for you with a refundable deposit. The hold period is typically 24-48 hours, which can be extended in special circumstances. This ensures the vehicle is reserved while you complete your decision-making process or financing arrangements.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Do you accept trade-ins?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely! We accept trade-ins and offer competitive valuations. To get the best value for your trade-in:</p>
+                            <ul>
+                                <li>Bring your vehicle for a physical inspection</li>
+                                <li>Provide service records and documentation</li>
+                                <li>Ensure your vehicle is clean and presentable</li>
+                                <li>Bring your ownership documents</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Financing Questions -->
+                <div class="faq-category" data-category="financing">
+                    <h2 class="category-title">Financing Options</h2>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What financing options do you offer?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We offer several financing options to make your purchase convenient:</p>
+                            <ul>
+                                <li>Bank financing through our partner institutions</li>
+                                <li>In-house financing plans</li>
+                                <li>Lease options</li>
+                                <li>Cash purchases</li>
+                                <li>Corporate fleet financing</li>
+                            </ul>
+                            <p>Our finance team will work with you to find the best option for your budget.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What documents do I need for financing?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Typically, you'll need:</p>
+                            <ul>
+                                <li>Valid Kenyan ID or passport</li>
+                                <li>KRA PIN certificate</li>
+                                <li>Recent pay slips (last 3 months)</li>
+                                <li>Bank statements (last 6 months)</li>
+                                <li>Proof of residence</li>
+                                <li>References (varies by financial institution)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Can I get pre-approved for financing?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we offer pre-approval services that allow you to:</p>
+                            <ul>
+                                <li>Know your budget before shopping</li>
+                                <li>Streamline the purchasing process</li>
+                                <li>Negotiate with confidence</li>
+                                <li>Complete your purchase faster</li>
+                            </ul>
+                            <p>Contact our finance department to start the pre-approval process.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Test Drives -->
+                <div class="faq-category" data-category="test-drives">
+                    <h2 class="category-title">Test Drives</h2>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How do I schedule a test drive?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>You can schedule a test drive in several ways:</p>
+                            <ul>
+                                <li>Call us at +254 700 123 456</li>
+                                <li>Use the contact form on our website</li>
+                                <li>Visit our showroom (appointment recommended)</li>
+                                <li>Email us at testdrive@samkfx.com</li>
+                            </ul>
+                            <p>We recommend scheduling in advance to ensure the vehicle you're interested in is available.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What do I need to bring for a test drive?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Please bring:</p>
+                            <ul>
+                                <li>Valid driver's license</li>
+                                <li>National ID or passport</li>
+                                <li>Any specific questions about the vehicle</li>
+                            </ul>
+                            <p>Our sales representatives will accompany you on the test drive to answer questions and highlight vehicle features.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Delivery -->
+                <div class="faq-category" data-category="delivery">
+                    <h2 class="category-title">Delivery Process</h2>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How long does delivery take after purchase?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Delivery time depends on several factors:</p>
+                            <ul>
+                                <li>For in-stock vehicles: 2-3 business days</li>
+                                <li>For vehicles requiring preparation: 3-5 business days</li>
+                                <li>For special orders: 2-4 weeks (depending on availability)</li>
+                                <li>For financed vehicles: 3-5 business days after loan approval</li>
+                            </ul>
+                            <p>We'll keep you updated throughout the process and ensure a smooth delivery experience.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            Do you offer home delivery?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we offer home delivery within Nairobi and surrounding areas. For locations outside our standard delivery zone, we can arrange delivery at an additional cost. Our delivery service includes:</p>
+                            <ul>
+                                <li>Thorough vehicle inspection upon delivery</li>
+                                <li>Explanation of vehicle features and controls</li>
+                                <li>Completion of all necessary paperwork</li>
+                                <li>Follow-up to ensure your satisfaction</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Warranty & Service -->
+                <div class="faq-category" data-category="warranty">
+                    <h2 class="category-title">Warranty & Service</h2>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            What warranty do you offer on your vehicles?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>All our vehicles come with:</p>
+                            <ul>
+                                <li>Standard 3-month warranty on all vehicles</li>
+                                <li>6-month warranty on engine and transmission</li>
+                                <li>Optional extended warranty plans available</li>
+                                <li>Warranty details vary by vehicle age and condition</li>
+                            </ul>
+                            <p>Our sales team will provide specific warranty information for the vehicle you're interested in.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            How do I schedule service for my vehicle?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>You can schedule service in several ways:</p>
+                            <ul>
+                                <li>Call our service department: +254 711 987 654</li>
+                                <li>Email: service@samkfx.com</li>
+                                <li>Use our online booking system on our website</li>
+                                <li>Visit our service center during business hours</li>
+                            </ul>
+                            <p>We recommend scheduling appointments in advance to minimize waiting time.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Still Have Questions -->
+                <div class="faq-cta">
+                    <h2>Still Have Questions?</h2>
+                    <p>Can't find the answer you're looking for? Please reach out to our friendly team.</p>
+                    <div class="cta-buttons">
+                        <a href="contact us.html" class="cta-btn primary">Contact Us</a>
+                        <a href="tel:+254743057426" class="cta-btn secondary">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-content">
+                <p class="connect">CONNECT WITH US</p>
+                <div class="footer-images">
+                    <img src="images/instagram_1400829.png" alt="Instagram">
+                    <img src="images/phone-call_455705.png" alt="Phone">
+                    <img src="images/linkedin_1384046.png" alt="LinkedIn">
+                    <img src="images/twitter-alt-circle_12107562.png" alt="Twitter">
+                    <img src="images/email_542689.png" alt="Email">
+                </div>
+                <p class="care">For any comments and enquiries,<br>Reach us out through our social media platforms.</p>
+                <button class="Subscribe">Subscribe</button>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">ABOUT US</p>
+                <p class="care">Our Story</p>
+                <p class="care">Our sales</p>
+                <p class="care">Enquiries</p>
+                <p class="care">Where we are located</p>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">CUSTOMER SUPPORT</p>
+                <p class="care">Track your order</p>
+                <p class="care">Shipping information </p>
+                <p class="care">Help center</p>
+                <p class="care">Contact us</p>
+            </div>
+        </div>
+    </footer>
+    
+    <p style="color: rgb(11, 15, 225);"><u><i>&copy; copyright Sam K-FX 2025</i></u></p>
+    
+    <script src="Styles/script.js"></script>
+    <script src="Styles/faqs.js"></script>
+</body>
+</html>

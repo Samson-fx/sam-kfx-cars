@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Sam K-FX Shop</title>
+    <link rel="stylesheet" href="Styles/Styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   
+    <header>
+        <nav class="menu">
+            <ul>
+                <img class="logo" src="images/Logo.jpeg" height="100px" width="70px">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="contact us.html">Contact us</a></li>
+                <li><a href="FAQs.html">FAQs</a></li>
+                <li><a href="Cart.html" class="active">Cart</a></li>
+            </ul>
+            <ul class="buttons">
+                <button class="login-button" title="log in"> Log in</button>
+                <button class="signup-button" title="Sign up">Sign up</button>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="cart-container">
+        <!-- Hero Section -->
+        <section class="cart-hero">
+            <div class="hero-content">
+                <h1>Your Shopping Cart</h1>
+                <p>Review your selected vehicles and proceed to checkout</p>
+            </div>
+        </section>
+
+        <!-- Cart Content -->
+        <section class="cart-content">
+            <div class="container">
+                <!-- Empty Cart Message -->
+                <div id="emptyCart" class="empty-cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h2>Your cart is empty</h2>
+                    <p>Looks like you haven't added any vehicles to your cart yet.</p>
+                    <a href="Products.html" class="cta-btn primary">Browse Vehicles</a>
+                </div>
+
+                <!-- Cart with Items -->
+                <div id="cartWithItems" class="cart-with-items" style="display: none;">
+                    <div class="cart-grid">
+                        <!-- Cart Items -->
+                        <div class="cart-items">
+                            <div class="cart-header">
+                                <h2>Cart Items (<span id="cartCount">0</span>)</h2>
+                                <button id="clearCart" class="clear-cart-btn">
+                                    <i class="fas fa-trash"></i> Clear Cart
+                                </button>
+                            </div>
+
+                            <div class="cart-items-list" id="cartItemsList">
+                                <!-- Cart items will be dynamically added here -->
+                            </div>
+                        </div>
+
+                        <!-- Order Summary -->
+                        <div class="order-summary">
+                            <h2>Order Summary</h2>
+                            
+                            <div class="summary-details">
+                                <div class="summary-row">
+                                    <span>Subtotal:</span>
+                                    <span id="subtotal">KSH 0</span>
+                                </div>
+                                
+                                <div class="summary-row">
+                                    <span>Delivery Fee:</span>
+                                    <span id="deliveryFee">KSH 0</span>
+                                </div>
+                                
+                                <div class="summary-row">
+                                    <span>Tax (14%):</span>
+                                    <span id="tax">KSH 0</span>
+                                </div>
+                                
+                                <div class="summary-row discount-row">
+                                    <div>
+                                        <span>Discount:</span>
+                                        <button id="applyDiscount" class="discount-btn">Apply Code</button>
+                                    </div>
+                                    <span id="discount">-KSH 0</span>
+                                </div>
+                                
+                                <div class="discount-input" id="discountInput" style="display: none;">
+                                    <input type="text" id="discountCode" placeholder="Enter discount code">
+                                    <button id="submitDiscount">Apply</button>
+                                </div>
+                                
+                                <div class="summary-divider"></div>
+                                
+                                <div class="summary-row total-row">
+                                    <span>Total:</span>
+                                    <span id="total">KSH 0</span>
+                                </div>
+                            </div>
+
+                            <button id="checkoutBtn" class="checkout-btn">
+                                Proceed to Checkout
+                            </button>
+
+                            <div class="secure-checkout">
+                                <i class="fas fa-lock"></i>
+                                <span>Secure checkout</span>
+                            </div>
+
+                            <div class="payment-methods">
+                                <p>We accept:</p>
+                                <div class="payment-icons">
+                                    <i class="fab fa-cc-visa"></i>
+                                    <i class="fab fa-cc-mastercard"></i>
+                                    <i class="fab fa-cc-amex"></i>
+                                    <i class="fab fa-cc-paypal"></i>
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recently Viewed -->
+                    <div class="recently-viewed">
+                        <h2>Recently Viewed Vehicles</h2>
+                        <div class="recent-items" id="recentItems">
+                            <!-- Recently viewed items will be dynamically added here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Section -->
+        <section class="cart-support">
+            <div class="container">
+                <div class="support-grid">
+                    <div class="support-item">
+                        <div class="support-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Free Delivery</h3>
+                        <p>Free delivery within Nairobi for orders over KSH 1,000,000</p>
+                    </div>
+                    
+                    <div class="support-item">
+                        <div class="support-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Warranty Included</h3>
+                        <p>All vehicles come with our standard warranty package</p>
+                    </div>
+                    
+                    <div class="support-item">
+                        <div class="support-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>24/7 Support</h3>
+                        <p>Our team is available to answer your questions anytime</p>
+                    </div>
+                    
+                    <div class="support-item">
+                        <div class="support-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <h3>Easy Returns</h3>
+                        <p>7-day return policy on all vehicles</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-content">
+                <p class="connect">CONNECT WITH US</p>
+                <div class="footer-images">
+                    <img src="images/instagram_1400829.png" alt="Instagram">
+                    <img src="images/phone-call_455705.png" alt="Phone">
+                    <img src="images/linkedin_1384046.png" alt="LinkedIn">
+                    <img src="images/twitter-alt-circle_12107562.png" alt="Twitter">
+                    <img src="images/email_542689.png" alt="Email">
+                </div>
+                <p class="care">For any comments and enquiries,<br>Reach us out through our social media platforms.</p>
+                <button class="Subscribe">Subscribe</button>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">ABOUT US</p>
+                <p class="care">Our Story</p>
+                <p class="care">Our sales</p>
+                <p class="care">Enquiries</p>
+                <p class="care">Where we are located</p>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">CUSTOMER SUPPORT</p>
+                <p class="care">Track your order</p>
+                <p class="care">Shipping information </p>
+                <p class="care">Help center</p>
+                <p class="care">Contact us</p>
+            </div>
+        </div>
+    </footer>
+    
+    <p style="color: rgb(11, 15, 225);"><u><i>&copy; copyright Sam K-FX 2025</i></u></p>
+    
+    <script src="Styles/script.js"></script>
+    <script src="Styles/cart.js"></script>
+</body>
+</html>

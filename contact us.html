@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sam K-FX Shop</title>
+    <link rel="stylesheet" href="Styles/Styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   
+    <header>
+        <nav class="menu">
+            <ul>
+                <img class="logo" src="images/Logo.jpeg" height="100px" width="70px">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="contact us.html" class="active">Contact us</a></li>
+                <li><a href="FAQs.html">FAQs</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+            </ul>
+            <ul class="buttons">
+                <button class="login-button" title="log in"> Log in</button>
+                <button class="signup-button" title="Sign up">Sign up</button>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contact-container">
+        <!-- Hero Section -->
+        <section class="contact-hero">
+            <div class="hero-content">
+                <h1>Get In Touch</h1>
+                <p>We're here to help you find your dream car</p>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h2>Send Us a Message</h2>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="test-drive">Schedule Test Drive</option>
+                                    <option value="finance">Financing Options</option>
+                                    <option value="service">Vehicle Service</option>
+                                    <option value="parts">Parts Inquiry</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="error-message" id="subjectError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2>Contact Information</h2>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Visit Our Showroom</h3>
+                                <p>123 Luxury Motors Avenue<br>Westlands, Nairobi<br>Kenya</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Call Us</h3>
+                                <p>+254 700 123 456<br>+254 711 987 654</p>
+                                <p>Mon-Sat: 8:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email Us</h3>
+                                <p>info@samkfx.com<br>sales@samkfx.com<br>support@samkfx.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Opening Hours</h3>
+                                <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="social-media">
+                            <h3>Follow Us</h3>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="container">
+                <h2>Find Us Here</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63841.43096829513!2d36.70849234517818!3d-1.221636635852309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1975eeba8777%3A0x4e70e3f9b2e4c8b2!2sWestlands%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1684321099999!5m2!1sen!2ske" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Preview Section -->
+        <section class="faq-preview">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+                
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>Do you offer test drives?</h3>
+                        <p>Yes, we encourage test drives for all our vehicles. Please schedule in advance to ensure availability.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What financing options are available?</h3>
+                        <p>We offer various financing options through our partner banks and financial institutions.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you provide vehicle maintenance?</h3>
+                        <p>Yes, we have a state-of-the-art service center with certified technicians.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Can I trade in my current vehicle?</h3>
+                        <p>Absolutely! We accept trade-ins and offer competitive valuations.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-cta">
+                    <a href="FAQs.html" class="cta-btn">View All FAQs</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-content">
+                <p class="connect">CONNECT WITH US</p>
+                <div class="footer-images">
+                    <img src="images/instagram_1400829.png" alt="Instagram">
+                    <img src="images/phone-call_455705.png" alt="Phone">
+                    <img src="images/linkedin_1384046.png" alt="LinkedIn">
+                    <img src="images/twitter-alt-circle_12107562.png" alt="Twitter">
+                    <img src="images/email_542689.png" alt="Email">
+                </div>
+                <p class="care">For any comments and enquiries,<br>Reach us out through our social media platforms.</p>
+                <button class="Subscribe">Subscribe</button>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">ABOUT US</p>
+                <p class="care">Our Story</p>
+                <p class="care">Our sales</p>
+                <p class="care">Enquiries</p>
+                <p class="care">Where we are located</p>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">CUSTOMER SUPPORT</p>
+                <p class="care">Track your order</p>
+                <p class="care">Shipping information </p>
+                <p class="care">Help center</p>
+                <p class="care">Contact us</p>
+            </div>
+        </div>
+    </footer>
+    
+    <p style="color: rgb(11, 15, 225);"><u><i>&copy; copyright Sam K-FX 2025</i></u></p>
+    
+    <script src="Styles/script.js"></script>
+    <script src="Styles/contact.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sam K-FX Shop</title>
+    <link rel="stylesheet" href="Styles/Styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   
+    <header>
+        <nav class="menu">
+            <ul>
+                <img class="logo" src="images/Logo.jpeg" height="100px" width="70px">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="contact us.html" class="active">Contact us</a></li>
+                <li><a href="FAQs.html">FAQs</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+            </ul>
+            <ul class="buttons">
+                <button class="login-button" title="log in"> Log in</button>
+                <button class="signup-button" title="Sign up">Sign up</button>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contact-container">
+        <!-- Hero Section -->
+        <section class="contact-hero">
+            <div class="hero-content">
+                <h1>Get In Touch</h1>
+                <p>We're here to help you find your dream car</p>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h2>Send Us a Message</h2>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="test-drive">Schedule Test Drive</option>
+                                    <option value="finance">Financing Options</option>
+                                    <option value="service">Vehicle Service</option>
+                                    <option value="parts">Parts Inquiry</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="error-message" id="subjectError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2>Contact Information</h2>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Visit Our Showroom</h3>
+                                <p>123 Luxury Motors Avenue<br>Westlands, Nairobi<br>Kenya</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Call Us</h3>
+                                <p>+254 700 123 456<br>+254 711 987 654</p>
+                                <p>Mon-Sat: 8:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email Us</h3>
+                                <p>info@samkfx.com<br>sales@samkfx.com<br>support@samkfx.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Opening Hours</h3>
+                                <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="social-media">
+                            <h3>Follow Us</h3>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="container">
+                <h2>Find Us Here</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63841.43096829513!2d36.70849234517818!3d-1.221636635852309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1975eeba8777%3A0x4e70e3f9b2e4c8b2!2sWestlands%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1684321099999!5m2!1sen!2ske" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Preview Section -->
+        <section class="faq-preview">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+                
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>Do you offer test drives?</h3>
+                        <p>Yes, we encourage test drives for all our vehicles. Please schedule in advance to ensure availability.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What financing options are available?</h3>
+                        <p>We offer various financing options through our partner banks and financial institutions.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you provide vehicle maintenance?</h3>
+                        <p>Yes, we have a state-of-the-art service center with certified technicians.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Can I trade in my current vehicle?</h3>
+                        <p>Absolutely! We accept trade-ins and offer competitive valuations.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-cta">
+                    <a href="FAQs.html" class="cta-btn">View All FAQs</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-content">
+                <p class="connect">CONNECT WITH US</p>
+                <div class="footer-images">
+                    <img src="images/instagram_1400829.png" alt="Instagram">
+                    <img src="images/phone-call_455705.png" alt="Phone">
+                    <img src="images/linkedin_1384046.png" alt="LinkedIn">
+                    <img src="images/twitter-alt-circle_12107562.png" alt="Twitter">
+                    <img src="images/email_542689.png" alt="Email">
+                </div>
+                <p class="care">For any comments and enquiries,<br>Reach us out through our social media platforms.</p>
+                <button class="Subscribe">Subscribe</button>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">ABOUT US</p>
+                <p class="care">Our Story</p>
+                <p class="care">Our sales</p>
+                <p class="care">Enquiries</p>
+                <p class="care">Where we are located</p>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">CUSTOMER SUPPORT</p>
+                <p class="care">Track your order</p>
+                <p class="care">Shipping information </p>
+                <p class="care">Help center</p>
+                <p class="care">Contact us</p>
+            </div>
+        </div>
+    </footer>
+    
+    <p style="color: rgb(11, 15, 225);"><u><i>&copy; copyright Sam K-FX 2025</i></u></p>
+    
+    <script src="Styles/script.js"></script>
+    <script src="Styles/contact.js"></script>
+</body>
+</html>

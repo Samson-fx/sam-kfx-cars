@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Sam K-FX Shop</title>
+    <link rel="stylesheet" href="Styles/Styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   
+    <header>
+        <nav class="menu">
+            <ul>
+                <img class="logo" src="images/Logo.jpeg" height="100px" width="70px">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Products.html" class="active">Products</a></li>
+                <li><a href="contact us.html">Contact us</a></li>
+                <li><a href="FAQs.html">FAQs</a></li>
+                <li><a href="Cart.html">Cart</a></li>
+            </ul>
+            <ul class="buttons">
+                <button class="login-button" title="log in"> Log in</button>
+                <button class="signup-button" title="Sign up">Sign up</button>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="products-container">
+        <div class="products-header">
+            <h1>Our Luxury Vehicle Collection</h1>
+            <p>Discover the finest selection of premium vehicles</p>
+        </div>
+
+        <div class="products-toolbar">
+            <div class="search-box">
+                <input type="text" id="productSearch" placeholder="Search by brand, model, or feature...">
+                <i class="fas fa-search"></i>
+            </div>
+            
+            <div class="view-options">
+                <button class="view-btn active" id="gridView"><i class="fas fa-th"></i></button>
+                <button class="view-btn" id="listView"><i class="fas fa-list"></i></button>
+            </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Product 1 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Marcedes benz.jpeg" alt="Mercedes Benz">
+                    <button class="wishlist-btn" data-product-id="1">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="1">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Mercedes Benz</h3>
+                    <p class="product-description">Luxury sedan with advanced features and premium comfort.</p>
+                    <div class="product-meta">
+                        <span>Mercedes</span>
+                        <span>2023</span>
+                    </div>
+                    <div class="product-price">KSH 16,200,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Audi.jpeg" alt="Audi Q5">
+                    <button class="wishlist-btn" data-product-id="2">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="2">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Audi Q5</h3>
+                    <p class="product-description">Premium compact SUV with Quattro all-wheel drive.</p>
+                    <div class="product-meta">
+                        <span>Audi</span>
+                        <span>2022</span>
+                    </div>
+                    <div class="product-price">KSH 4,500,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/BMW.jpeg" alt="BMW X5">
+                    <button class="wishlist-btn" data-product-id="3">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="3">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">BMW X5</h3>
+                    <p class="product-description">Sports Activity Vehicle with dynamic performance and luxury.</p>
+                    <div class="product-meta">
+                        <span>BMW</span>
+                        <span>2023</span>
+                    </div>
+                    <div class="product-price">KSH 7,510,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Lamborghini.jpeg" alt="White Lamborghini">
+                    <button class="wishlist-btn" data-product-id="4">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="4">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">White Lamborghini</h3>
+                    <p class="product-description">Exotic sports car with breathtaking performance and design.</p>
+                    <div class="product-meta">
+                        <span>Lamborghini</span>
+                        <span>2024</span>
+                    </div>
+                    <div class="product-price">$508,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Range Rover.jpeg" alt="Range Rover">
+                    <button class="wishlist-btn" data-product-id="5">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="5">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Range Rover</h3>
+                    <p class="product-description">Ultimate luxury SUV with unparalleled refinement and capability.</p>
+                    <div class="product-meta">
+                        <span>Range Rover</span>
+                        <span>2023</span>
+                    </div>
+                    <div class="product-price">KSH 30,000,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Rolls-Royce.jpeg" alt="Rolls-Royce">
+                    <button class="wishlist-btn" data-product-id="6">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="6">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Rolls-Royce</h3>
+                    <p class="product-description">The pinnacle of automotive luxury and craftsmanship.</p>
+                    <div class="product-meta">
+                        <span>Rolls-Royce</span>
+                        <span>2023</span>
+                    </div>
+                    <div class="product-price">$200,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/SUV.jpeg" alt="SUV">
+                    <button class="wishlist-btn" data-product-id="7">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="7">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">SUV</h3>
+                    <p class="product-description">Versatile SUV with spacious interior and modern features.</p>
+                    <div class="product-meta">
+                        <span>Toyota</span>
+                        <span>2022</span>
+                    </div>
+                    <div class="product-price">$120,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Lexus LX.jpeg" alt="2025 Lexus LX">
+                    <button class="wishlist-btn" data-product-id="8">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="8">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">2025 Lexus LX</h3>
+                    <p class="product-description">Premium luxury SUV with advanced technology and comfort.</p>
+                    <div class="product-meta">
+                        <span>Lexus</span>
+                        <span>2025</span>
+                    </div>
+                    <div class="product-price">KSH 12,000,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/tei _ Land Cruiser Prado⚪️⚫️🔴 ・ Front and rear✔️….jpeg" alt="Toyota Landcruiser Prado">
+                    <button class="wishlist-btn" data-product-id="9">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="9">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Toyota Landcruiser Prado</h3>
+                    <p class="product-description">Robust and reliable SUV for both city and off-road adventures.</p>
+                    <div class="product-meta">
+                        <span>Toyota</span>
+                        <span>2023</span>
+                    </div>
+                    <div class="product-price">KSH 8,500,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+                </div>
+            </div>
+            <!--product 10-->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Toyota Land Cruiser 300 Series.jpeg" alt="Toyota Land Cruiser 300 Series">
+                    <button class="wishlist-btn" data-product-id="10">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="10">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                    </div>
+                <div class="product-info">
+                    <h3 class="product-title">Toyota Land Cruiser 300 Series</h3>
+                    <p class="product-description">The latest generation of the iconic Land Cruiser with enhanced performance and luxury.</p>
+                    <div class="product-meta">
+                        <span>Toyota</span>
+                        <span>2024</span>
+                    </div>
+                    <div class="product-price">KSH 10,000,000</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>
+            </div>
+            <!--product 11-->
+            <div class="product-card grid-view">
+                <div class="product-image">
+                    <img src="images/Tesla Model S.jpeg" alt="Tesla Model S">
+                    <button class="wishlist-btn" data-product-id="11">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="quick-view-btn" data-product-id="11">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Tesla Model S</h3>
+                    <p class="product-description">High-performance electric sedan with cutting-edge technology and long-range capability.</p>
+                    <div class="product-meta">
+                        <span>Tesla</span>
+                        <span>2023</span>
+                    </div>
+                    <div class="product-price">$89,990</div>
+                    <div class="product-card-actions">
+                        <button class="button" title="Add to cart">Add to cart</button>
+                        <button class="buy" title="Buy now">Buy now</button>
+                    </div>   
+                </div>
+                <!--product 11-->
+                <div class="product-card grid-view">
+                    <div class="product-image">
+                        <img src="images/Tesla Model X.jpeg" alt="Tesla Model X">
+                        <button class="wishlist-btn" data-product-id="12">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn" data-product-id="12">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tesla Model X</h3>
+                        <p class="product-description">Luxury electric SUV with falcon-wing doors and impressive performance.</p>
+                        <div class="product-meta">
+                            <span>Tesla</span>
+                            <span>2023</span>
+                        </div>
+                        <div class="product-price">$99,990</div>
+                        <div class="product-card-actions">
+                            <button class="button" title="Add to cart">Add to cart</button>
+                            <button class="buy" title="Buy now">Buy now</button>
+                        </div>
+                </div>
+                <!--product 12-->
+
+
+
+
+        </div>
+    </div>
+
+    <!-- Product Quick View Modal -->
+    <div id="quickViewModal" class="modal">
+        <div class="modal-content product-modal">
+            <span class="close">&times;</span>
+            <div id="quickViewContent"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-content">
+                <p class="connect">CONNECT WITH US</p>
+                <div class="footer-images">
+                    <img src="images/instagram_1400829.png" alt="Instagram">
+                    <img src="images/phone-call_455705.png" alt="Phone">
+                    <img src="images/linkedin_1384046.png" alt="LinkedIn">
+                    <img src="images/twitter-alt-circle_12107562.png" alt="Twitter">
+                    <img src="images/email_542689.png" alt="Email">
+                </div>
+                <p class="care">For any comments and enquiries,<br>Reach us out through our social media platforms.</p>
+                <button class="Subscribe">Subscribe</button>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">ABOUT US</p>
+                <p class="care">Our Story</p>
+                <p class="care">Our sales</p>
+                <p class="care">Enquiries</p>
+                <p class="care">Where we are located</p>
+            </div>
+            <div class="footer-line"></div>
+            <div class="about-us">
+                <p class="connect">CUSTOMER SUPPORT</p>
+                <p class="care">Track your order</p>
+                <p class="care">Shipping information </p>
+                <p class="care">Help center</p>
+                <p class="care">Contact us</p>
+            </div>
+        </div>
+    </footer>
+    
+    <p style="color: rgb(11, 15, 225);"><u><i>&copy; copyright Sam K-FX 2025</i></u></p>
+    
+    <script src="Styles/script.js"></script>
+    <script src="Styles/products.js"></script>"
+    
+    <!-- Simple JavaScript for basic interactions -->
+     <!-- Add this for testing -->
+<button onclick="debugCart()" 
+        style="position: fixed; bottom: 20px; right: 20px; padding: 10px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; z-index: 1000;">
+    Debug Cart
+</button>
+
+<script>
+function debugCart() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    console.log('Current cart:', cart);
+    alert(`Cart has ${cart.length} items\nClick OK then check Console (F12) for details.`);
+}
+</script>
+    
+</body>
+</html>
